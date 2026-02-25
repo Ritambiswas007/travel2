@@ -1,0 +1,12 @@
+# Build output
+lib/
+dist/
+index.js
+
+# Prisma generated
+generated/
+**/generated/**
+**/prisma/generated/**
+
+# Node
+node_modules/

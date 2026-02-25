@@ -1,0 +1,39 @@
+# Node modules (will be re-installed)
+node_modules
+
+# Local env & secrets
+.env
+.env.local
+.env.dev
+.env.prod
+
+# Logs
+npm-debug.log
+yarn-error.log
+*.log
+
+# Tests
+__tests__/
+test/
+tests/
+
+# Docs & assets
+docs/
+README.md
+*.md
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Source maps
+*.map
+
+# Temp / build cache
+.tmp/
+.cache/
+dist/
+
+# Prisma (optional)
+prisma/migrations/
